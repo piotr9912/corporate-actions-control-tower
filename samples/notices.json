@@ -1,0 +1,93 @@
+[
+  {
+    "event": "CA-4101",
+    "issuer": "Baltic Renewables",
+    "revision": 1,
+    "cutoff": "2026-12-14T11:30:00Z",
+    "eligible": 12000,
+    "options": [
+      "CASH",
+      "STOCK"
+    ],
+    "election": {
+      "revision": 1,
+      "option": "STOCK",
+      "units": 12000
+    }
+  },
+  {
+    "event": "CA-4102",
+    "issuer": "Linden Mobility",
+    "revision": 1,
+    "cutoff": "2026-12-14T09:45:00Z",
+    "eligible": 8500,
+    "options": [
+      "CASH",
+      "STOCK"
+    ],
+    "election": {
+      "revision": 1,
+      "option": "STOCK",
+      "units": 9000
+    }
+  },
+  {
+    "event": "CA-4103",
+    "issuer": "Harbor Systems",
+    "revision": 1,
+    "cutoff": "2026-12-14T11:00:00Z",
+    "eligible": 6000,
+    "options": [
+      "CASH",
+      "STOCK"
+    ],
+    "election": null
+  },
+  {
+    "event": "CA-4104",
+    "issuer": "Orion Foods",
+    "revision": 1,
+    "cutoff": "2026-12-14T16:00:00Z",
+    "eligible": 4000,
+    "options": [
+      "CASH",
+      "STOCK"
+    ],
+    "election": {
+      "revision": 1,
+      "option": "STOCK",
+      "units": 5000
+    }
+  },
+  {
+    "event": "CA-4105",
+    "issuer": "Nordic Paper",
+    "revision": 1,
+    "cutoff": "2026-12-14T17:00:00Z",
+    "eligible": 9800,
+    "options": [
+      "CASH",
+      "STOCK"
+    ],
+    "election": {
+      "revision": 1,
+      "option": "STOCK",
+      "units": 8200
+    }
+  },
+  {
+    "event": "CA-4106",
+    "issuer": "Alpine Networks",
+    "revision": 1,
+    "cutoff": "2026-12-14T14:15:00Z",
+    "eligible": 2600,
+    "options": [
+      "CASH"
+    ],
+    "election": {
+      "revision": 1,
+      "option": "STOCK",
+      "units": 2600
+    }
+  }
+]

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Beacon · Election review</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+            <path fill="#cbfb81" d="M1 26 15 2l5 8-10 16zm13 0 8-13 7 13z" />
+          </svg>
+          Beacon</strong
+        ><span>Corporate actions</span><small id="db"></small>
+      </nav>
+    </header>
+    <main>
+      <div class="row lead">
+        <div>
+          <small
+            >SIMULATION &nbsp; / &nbsp; 14 DEC 2026 &nbsp; · &nbsp; 10:00
+            UTC</small
+          >
+          <h1>Election review</h1>
+        </div>
+        <div class="row">
+          <button id="refresh">Refresh</button
+          ><button class="primary" id="open">＋ Import notice</button>
+        </div>
+      </div>
+      <div class="stats" id="stats"></div>
+      <p id="message" role="status"></p>
+      <div class="grid">
+        <aside>
+          <div class="row">
+            <h2>Event queue</h2>
+            <select aria-label="Filter queue" id="filter">
+              <option>All events</option>
+              <option>Pending</option>
+              <option>Blocked</option>
+              <option>Ready</option>
+              <option>Escalated</option>
+            </select>
+          </div>
+          <div id="list"></div>
+        </aside>
+        <article id="panel"></article>
+      </div>
+      <footer>
+        Fictional data · Fixed scenario clock · Internal review only · No
+        instructions are submitted
+      </footer>
+    </main>
+    <dialog id="modal">
+      <div class="row">
+        <h2>Import notice</h2>
+        <button id="close">Close</button>
+      </div>
+      <p>
+        Load a sample for CA-4101 or paste a complete JSON notice. Each newer
+        revision reopens review.
+      </p>
+      <div class="row">
+        <button id="amend">Rev 2 · Earlier cutoff</button
+        ><button id="correct">Rev 3 · Reconfirmed</button>
+      </div>
+      <textarea id="input" rows="16" aria-label="Notice JSON"></textarea>
+      <label
+        ><input id="model" type="checkbox" disabled /> Ask local Ollama to
+        select a follow-up</label
+      >
+      <p id="error" role="status"></p>
+      <button class="primary" id="send">Analyze &amp; import</button>
+    </dialog>
+  </body>
+</html>

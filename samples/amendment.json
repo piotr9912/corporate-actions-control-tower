@@ -1,0 +1,16 @@
+{
+  "event": "CA-4101",
+  "issuer": "Baltic Renewables",
+  "revision": 2,
+  "cutoff": "2026-12-14T09:30:00Z",
+  "eligible": 12000,
+  "options": [
+    "CASH",
+    "STOCK"
+  ],
+  "election": {
+    "revision": 1,
+    "option": "STOCK",
+    "units": 12000
+  }
+}

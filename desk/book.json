@@ -1,0 +1,9 @@
+{
+ "EXPIRED":["CA-01","Escalate to the duty lead. Do not assume a late instruction will be accepted.","Request written confirmation of the current event status."],
+ "NO_INSTRUCTION":["CA-02","Request a documented election from the authorized team.","Check the outstanding instruction queue."],
+ "STALE":["CA-03","Reconfirm the election against the amended notice.","Compare the new terms with the prior instruction."],
+ "QUANTITY":["CA-04","Reconcile elected units with the eligible position.","Ask custody to confirm the record-date balance."],
+ "OPTION":["CA-05","Obtain an election for an available option.","Check the latest option list with the event team."],
+ "URGENT":["CA-06","Flag the approaching cutoff to the reviewer.","Check the review queue with the duty lead."],
+ "CLEAR":["CA-07","Verify the evidence and record internal readiness.","Review the latest position and election together."]
+}
